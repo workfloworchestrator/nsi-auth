@@ -52,6 +52,7 @@ nsi-dds-proxy) can confirm mTLS happened and identify the client.
   - [3. Configuration Options](#3-configuration-options)
   - [4. Ingress Configuration](#4-ingress-configuration)
 - [Versioning](#versioning)
+- [Contributing](#contributing)
 - [See Also](#-see-also)
 
 ---
@@ -405,6 +406,11 @@ build without that argument fails rather than producing a mislabelled image:
 ```bash
 docker build --build-arg VERSION="$(uvx --from setuptools-scm python -m setuptools_scm)" -t nsi-auth .
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions made with AI tools are welcome, but a human
+must review, test and stand behind them.
 
 ---
 

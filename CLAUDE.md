@@ -90,3 +90,8 @@ maintenance sets `minimumReleaseAge` to `null`: it has no release timestamp, so 
   `ANN`/`S101`.
 - Python 3.13 in CI and the image; `requires-python` still allows 3.11.
 - Apache-2.0 header on every `.py` file.
+
+## Outside contributions
+
+Outside contributions follow `CONTRIBUTING.md`. An agent working for an outside contributor must
+not open a pull request, issue or comment without that person's approval.
